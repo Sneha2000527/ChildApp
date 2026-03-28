@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ChildApp.MainPage" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <!-- BASIC DETAILS -->
+            <Label Text="Basic Details" FontSize="20" FontAttributes="Bold"/>
+
+            <Entry x:Name="ChildNameEntry" Placeholder="Child Name"/>
+            <Entry x:Name="FatherEntry" Placeholder="Father Name"/>
+            <Entry x:Name="MotherEntry" Placeholder="Mother Name"/>
+            <Entry x:Name="GuardianEntry" Placeholder="Local Guardian Name"/>
+
+            <DatePicker x:Name="DobPicker" DateSelected="OnDateSelected"/>
+
+            <Entry x:Name="AgeEntry" Placeholder="Age" Keyboard="Numeric"/>
+
+            <Picker x:Name="GenderPicker" Title="Select Gender">
+                <Picker.Items>
+                    <x:String>Male</x:String>
+                    <x:String>Female</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <!-- SOCIAL -->
+            <Label Text="Social Details" FontSize="20" FontAttributes="Bold"/>
+
+            <Entry x:Name="ReligionEntry" Placeholder="Religion"/>
+            <Entry x:Name="CategoryEntry" Placeholder="Social Category"/>
+            <Entry x:Name="BPLAPL" Placeholder="BPL / APL"/>
+
+            <Entry x:Name="MobileEntry" Placeholder="Mobile Number" Keyboard="Numeric"/>
+            <Entry x:Name="AadhaarEntry" Placeholder="Aadhaar Number" Keyboard="Numeric"/>
+
+            <!-- STATUS -->
+            <Label Text="Status" FontSize="20" FontAttributes="Bold"/>
+
+            <Entry x:Name="DisabledEntry" Placeholder="Is Disabled (1/0)"/>
+            <Entry x:Name="DisabilityTypeEntry" Placeholder="Disability Type"/>
+            <Entry x:Name="OrphanEntry" Placeholder="Is Orphan (1/0)"/>
+            <Entry x:Name="CWSNEntry" Placeholder="Is CWSN (1/0)"/>
+
+            <!-- ADDRESS -->
+            <Label Text="Address" FontSize="20" FontAttributes="Bold"/>
+
+            <Entry x:Name="StateEntry" Placeholder="State ID"/>
+            <Entry x:Name="DistrictEntry" Placeholder="District ID"/>
+            <Entry x:Name="TahsilEntry" Placeholder="Tahsil ID"/>
+
+            <Entry x:Name="RuralEntry" Placeholder="Is Rural (1/0)"/>
+            <Entry x:Name="MunicipalEntry" Placeholder="Municipal Block"/>
+            <Entry x:Name="VillageEntry" Placeholder="Village/Ward"/>
+
+            <Entry x:Name="AddressEntry" Placeholder="Full Address"/>
+            <Entry x:Name="PincodeEntry" Placeholder="Pincode"/>
+
+            <!-- SCHOOL -->
+            <Label Text="School Details" FontSize="20" FontAttributes="Bold"/>
+
+            <Entry x:Name="EnrollEntry" Placeholder="Enroll Type (1-4)"/>
+            <Entry x:Name="SchoolNameEntry" Placeholder="School Name"/>
+            <Entry x:Name="UdiseEntry" Placeholder="UDISE Code"/>
+            <Entry x:Name="PENEntry" Placeholder="PE Number"/>
+            <Entry x:Name="ClassEntry" Placeholder="Class"/>
+
+            <Entry x:Name="AnganwadiEntry" Placeholder="Anganwadi Name"/>
+            <Entry x:Name="DropoutEntry" Placeholder="Dropout Months"/>
+            <Entry x:Name="LastSchoolEntry" Placeholder="Last School"/>
+            <Entry x:Name="LastClassEntry" Placeholder="Last Class"/>
+            <Entry x:Name="ReasonEntry" Placeholder="Reason"/>
+
+            <!-- SUBMIT -->
+            <Button Text="Submit"
+                BackgroundColor="Green"
+                TextColor="White"
+                Clicked="OnSubmitClicked"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
