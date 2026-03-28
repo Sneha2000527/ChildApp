@@ -6,6 +6,7 @@ namespace ChildApp
 {
     public class StudentRegistration
     {
+        public string ChildNameId { get; set; }
         public string ChildName { get; set; }
         public string FatherName { get; set; }
         public string MotherName { get; set; }
